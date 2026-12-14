@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wedding Invitation | अंश ❤️ आशुतोष</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Noto+Sans:wght@400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ivory: #F7F2E8;
+      --champagne: #E8D9BF;
+      --burgundy: #652E3B;
+      --emerald: #193D32;
+      --gold: #B89A62;
+      --charcoal: #28241F;
+    }
+
+    body {
+      background-color: var(--ivory);
+      color: var(--charcoal);
+      font-family: 'Noto Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .font-hindi {
+      font-family: 'Tiro Devanagari Hindi', 'Noto Serif Devanagari', serif;
+    }
+
+    .font-cinzel {
+      font-family: 'Cinzel', Georgia, serif;
+    }
+
+    .font-cormorant {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .paper-texture {
+      background-color: #F7F2E8;
+      background-image:
+        radial-gradient(rgba(184, 154, 98, 0.08) 1px, transparent 0),
+        radial-gradient(rgba(101, 46, 59, 0.04) 1px, transparent 0);
+      background-size: 28px 28px;
+      background-position: 0 0, 14px 14px;
+    }
+
+    @keyframes kenBurns {
+      0% {
+        transform: scale(1) translate3d(0, 0, 0);
+      }
+      100% {
+        transform: scale(1.1) translate3d(-1%, -1%, 0);
+      }
+    }
+
+    .animate-ken-burns {
+      animation: kenBurns 22s ease-in-out infinite alternate;
+    }
+
+    .fade-out-gate {
+      opacity: 0;
+      pointer-events: none;
+      transform: scale(1.03);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+  </style>
+</head>
+<body class="paper-texture antialiased selection:bg-[#652E3B] selection:text-[#F7F2E8]">
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 bg-[#193D32] text-[#F7F2E8] border border-[#B89A62] px-5 py-2.5 rounded-full shadow-xl text-sm font-medium opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-2">
+    <i data-lucide="check-circle" class="w-4 h-4 text-[#B89A62]"></i>
+    <span id="toast-message">Copied to clipboard</span>
+  </div>
+
+  <!-- A. Opening Envelope / Invitation Gate -->
+  <div id="intro-overlay" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#193D32]/95 backdrop-blur-sm">
+    <button id="skip-intro-btn" type="button" class="absolute top-5 right-5 text-xs tracking-[0.2em] uppercase text-[#E8D9BF] hover:text-white border border-[#B89A62]/50 px-4 py-2 rounded-full transition-colors">
+      Skip
+    </button>
+
+    <div class="relative w-full max-w-md bg-[#F7F2E8] border-2 border-[#B89A62] rounded-2xl p-8 sm:p-10 text-center shadow-2xl">
+      <svg class="absolute top-3 left-3 w-8 h-8 text-[#B89A62]" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M2 16V4a2 2 0 0 1 2-2h12M6 12V6h6" />
+        <circle cx="6" cy="6" r="1.5" fill="currentColor" />
+      </svg>
+      <svg class="absolute top-3 right-3 w-8 h-8 text-[#B89A62] rotate-90" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M2 16V4a2 2 0 0 1 2-2h12M6 12V6h6" />
+        <circle cx="6" cy="6" r="1.5" fill="currentColor" />
+      </svg>
+      <svg class="absolute bottom-3 left-3 w-8 h-8 text-[#B89A62] -rotate-90" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M2 16V4a2 2 0 0 1 2-2h12M6 12V6h6" />
+        <circle cx="6" cy="6" r="1.5" fill="currentColor" />
+      </svg>
+      <svg class="absolute bottom-3 right-3 w-8 h-8 text-[#B89A62] rotate-180" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M2 16V4a2 2 0 0 1 2-2h12M6 12V6h6" />
+        <circle cx="6" cy="6" r="1.5" fill="currentColor" />
+      </svg>
+
+      <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-[#652E3B]/10 border border-[#B89A62] flex items-center justify-center text-[#652E3B]">
+        <i data-lucide="sparkles" class="w-6 h-6"></i>
+      </div>
+
+      <p class="font-hindi text-sm text-[#652E3B] mb-1">॥ श्री गणेशाय नमः ॥</p>
+      <p class="font-cinzel text-xs tracking-[0.25em] text-[#B89A62] uppercase mb-4">Wedding Invitation</p>
+
+      <h1 id="gate-couple-en" class="font-cinzel text-2xl sm:text-3xl font-semibold tracking-[0.15em] text-[#652E3B] mb-5">
+        ANSH &amp; ASHUTOSH
+      </h1>
+
+      <div class="w-20 h-20 mx-auto mb-5 rounded-full bg-[#652E3B] border-2 border-[#B89A62] flex items-center justify-center shadow-lg ring-4 ring-[#652E3B]/15">
+        <span id="gate-monogram" class="font-cinzel text-lg font-semibold tracking-widest text-[#F7F2E8]">A &amp; A</span>
+      </div>
+
+      <p id="gate-month-year" class="font-cinzel text-sm tracking-[0.25em] text-[#28241F] mb-7">23 – 24 JANUARY 2027</p>
+
+      <button id="open-invite-btn" type="button" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-[#193D32] hover:bg-[#652E3B] text-[#F7F2E8] font-cinzel text-xs tracking-[0.2em] uppercase border border-[#B89A62] shadow-lg transition-all duration-300 hover:scale-105">
+        Open Your Invitation
+      </button>
+    </div>
+  </div>
+
+  <!-- B. Sticky Navigation Header -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-30 transition-all duration-300 text-[#F7F2E8] border-b border-transparent">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#top" id="nav-brand" class="font-cinzel text-sm sm:text-base font-semibold tracking-[0.18em] uppercase whitespace-nowrap">
+        ANSH &amp; ASHUTOSH
+      </a>
+
+      <nav class="hidden md:flex items-center gap-5 text-sm font-hindi">
+        <a href="#vandana" class="hover:text-[#B89A62] transition-colors">निमंत्रण</a>
+        <a href="#events" class="hover:text-[#B89A62] transition-colors">समारोह</a>
+        <a href="#venue" class="hover:text-[#B89A62] transition-colors">विवाह स्थल</a>
+        <a href="#countdown" class="hover:text-[#B89A62] transition-colors">शुभ घड़ी</a>
+        <a href="#family" class="hover:text-[#B89A62] transition-colors">परिवार</a>
+        <a href="#contact" class="hover:text-[#B89A62] transition-colors">संपर्क &amp; RSVP</a>
+        <button id="open-customizer-nav" type="button" class="ml-1 px-3.5 py-1.5 rounded-full bg-[#B89A62] text-[#28241F] font-sans text-xs font-semibold tracking-wider uppercase hover:bg-[#E8D9BF] transition-colors flex items-center gap-1.5">
+          <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i>
+          Edit
+        </button>
+      </nav>
+
+      <div class="flex items-center gap-2 md:hidden">
+        <button id="open-customizer-mobile" type="button" class="px-3 py-1.5 rounded-full bg-[#B89A62] text-[#28241F] text-xs font-semibold flex items-center gap-1">
+          <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i>
+          Edit
+        </button>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="p-2 rounded-lg border border-[#B89A62]/40">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-[#F7F2E8]/95 backdrop-blur-md text-[#652E3B] border-b border-[#B89A62] px-6 py-4 space-y-3 font-hindi text-base">
+      <a href="#vandana" class="block py-1 hover:text-[#193D32]">निमंत्रण</a>
+      <a href="#events" class="block py-1 hover:text-[#193D32]">समारोह</a>
+      <a href="#venue" class="block py-1 hover:text-[#193D32]">विवाह स्थल</a>
+      <a href="#countdown" class="block py-1 hover:text-[#193D32]">शुभ घड़ी</a>
+      <a href="#family" class="block py-1 hover:text-[#193D32]">परिवार</a>
+      <a href="#contact" class="block py-1 hover:text-[#193D32]">संपर्क &amp; RSVP</a>
+    </div>
+  </header>
+
+  <!-- C. Section 1: Hero (#top) -->
+  <section id="top" class="relative min-h-screen flex items-center justify-center px-4 py-24 overflow-hidden">
+    <img src="photo-1.webp" alt="Royal Palace Wedding Courtyard" class="absolute inset-0 w-full h-full object-cover animate-ken-burns" />
+    <div class="absolute inset-0 bg-gradient-to-b from-[#1a0f12]/75 via-[#28241F]/60 to-[#193D32]/85"></div>
+
+    <div class="relative z-10 w-full max-w-2xl mx-auto text-center border-2 border-[#B89A62]/80 rounded-t-full rounded-b-2xl bg-[#1a0f12]/50 backdrop-blur-[2px] px-6 sm:px-12 pt-16 sm:pt-20 pb-10 shadow-2xl">
+      <p class="font-hindi text-base sm:text-lg text-[#E8D9BF] mb-1">॥ श्री गणेशाय नमः ॥</p>
+      <p class="font-cinzel text-[11px] sm:text-xs tracking-[0.28em] text-[#B89A62] uppercase mb-6">
+        Wedding Invitation
+      </p>
+
+      <div class="space-y-2 mb-5">
+        <h2 id="hero-bride-hi" class="font-hindi text-3xl sm:text-5xl font-bold text-[#F7F2E8] leading-tight">
+          आयु० अंश (देवांशी)
+        </h2>
+        <p class="font-hindi text-xl sm:text-2xl text-[#B89A62]">संग</p>
+        <h2 id="hero-groom-hi" class="font-hindi text-3xl sm:text-5xl font-bold text-[#F7F2E8] leading-tight">
+          चि० आशुतोष पाराशर
+        </h2>
+      </div>
+
+      <div class="flex items-center justify-center gap-3 my-5">
+        <span class="h-px w-14 bg-[#B89A62]/70"></span>
+        <span class="w-2.5 h-2.5 rotate-45 bg-[#B89A62]"></span>
+        <span class="h-px w-14 bg-[#B89A62]/70"></span>
+      </div>
+
+      <p class="font-cormorant italic text-xl sm:text-2xl text-[#E8D9BF] max-w-md mx-auto mb-6">
+        Together Forever Begins Here
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4 text-sm sm:text-base font-hindi text-[#F7F2E8] border-t border-[#B89A62]/40 pt-5">
+        <span>शुभ विवाह</span>
+        <span class="text-[#B89A62]">&bull;</span>
+        <span id="hero-date-hi">23 – 24 जनवरी 2027</span>
+        <span class="text-[#B89A62]">&bull;</span>
+        <span id="hero-venue-short">हनुमान वाटिका, बाह, आगरा</span>
+      </div>
+    </div>
+
+    <a href="#vandana" class="absolute bottom-7 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-1.5 text-[#E8D9BF] hover:text-[#B89A62] transition-colors">
+      <span class="font-cinzel text-[10px] tracking-[0.28em] uppercase">Scroll To Explore</span>
+      <i data-lucide="chevron-down" class="w-4 h-4 animate-bounce"></i>
+    </a>
+  </section>
+
+  <!-- D. Section 2: Mangalacharan & Formal Family Invitation (#vandana) -->
+  <section id="vandana" class="py-16 sm:py-24 px-4">
+    <div class="max-w-3xl mx-auto relative bg-[#F7F2E8] border-2 border-[#B89A62] rounded-2xl p-8 sm:p-14 text-center shadow-lg">
+      <div class="w-16 h-16 mx-auto mb-5 rounded-full bg-[#652E3B] text-[#F7F2E8] flex items-center justify-center border-2 border-[#B89A62] shadow-md">
+        <i data-lucide="flame" class="w-7 h-7 text-[#E8D9BF]"></i>
+      </div>
+
+      <h3 class="font-hindi text-2xl sm:text-3xl font-bold text-[#652E3B] mb-4">
+        !! श्री गणेशाय नमः !!
+      </h3>
+
+      <p class="font-hindi text-lg sm:text-xl leading-relaxed text-[#652E3B] max-w-xl mx-auto mb-6">
+        मंगलम् भगवान विष्णु, मंगलम् गरुड़ ध्वजः।<br />
+        मंगलम् पुण्डरीकाक्षः, मंगलाय तनो हरिः॥
+      </p>
+
+      <div class="flex items-center justify-center gap-3 my-6">
+        <span class="h-px w-12 bg-[#B89A62]"></span>
+        <span class="w-2 h-2 rotate-45 bg-[#652E3B]"></span>
+        <span class="h-px w-12 bg-[#B89A62]"></span>
+      </div>
+
+      <div class="font-hindi text-base sm:text-lg leading-relaxed text-[#28241F] space-y-3 max-w-2xl mx-auto">
+        <p>परमपिता परमात्मा की अनुकम्पा के साथ पूर्वजों के आशीर्वाद से</p>
+        <p class="text-xl font-bold text-[#652E3B]">श्रीमती लौंग श्री एवं श्री गंगा प्रसाद शर्मा</p>
+        <p>अपनी सुपुत्री</p>
+        <div class="py-2">
+          <p id="inv-bride-hi" class="text-2xl font-bold text-[#193D32]">आयु० अंश (देवांशी)</p>
+          <p class="text-sm sm:text-base text-[#28241F]/85">सुपुत्री श्रीमती उषा एवं श्री मुकेश कुमार शर्मा</p>
+          <p class="text-sm text-[#652E3B]">निवासी: गूंगावली, बाह, आगरा</p>
+        </div>
+        <p class="text-lg font-semibold text-[#B89A62]">संग</p>
+        <div class="py-2">
+          <p id="inv-groom-hi" class="text-2xl font-bold text-[#193D32]">चि० आशुतोष पाराशर</p>
+          <p class="text-sm sm:text-base text-[#28241F]/85">सुपौत्र स्व. श्रीमती सोमवती देवी एवं स्व. श्री रामसेवक पाराशर</p>
+          <p class="text-sm sm:text-base text-[#28241F]/85">सुपुत्र श्रीमती बबली देवी एवं श्री दिनेश पाराशर</p>
+          <p class="text-sm text-[#652E3B]">मूल निवासी: ग्राम पूरा पाराशर, बाह, आगरा | हाल निवासी: टीचर्स कॉलोनी, बाह, आगरा</p>
+        </div>
+        <p class="pt-2">
+          के शुभ विवाहोत्सव की शुभ बेला पर आपको सादर आमंत्रित करते हैं। कृपया कार्यक्रमानुसार पधार कर वर-कन्या को अपना शुभ आशीर्वाद प्रदान कर हमें अनुगृहीत करें।
+        </p>
+      </div>
+
+      <!-- Special Wedding Message -->
+      <div class="mt-8 bg-[#193D32] text-[#F7F2E8] border border-[#B89A62] rounded-xl p-6 max-w-xl mx-auto shadow">
+        <p class="font-hindi text-lg sm:text-xl text-[#E8D9BF] mb-2">
+          “हल्दी है चन्दन है रिश्तों का बन्धन है, मेरी दीदी की शादी में आपका अभिनन्दन है।”
+        </p>
+        <p class="font-hindi text-sm font-semibold text-[#B89A62]">— दिव्या शर्मा</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- E. Section 3: Royal Wedding Itinerary (#events) -->
+  <section id="events" class="py-16 sm:py-24 px-4">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12 sm:mb-16">
+        <p class="font-cinzel text-xs tracking-[0.28em] text-[#B89A62] uppercase mb-2">
+          Wedding Events
+        </p>
+        <h2 class="font-hindi text-3xl sm:text-5xl font-bold text-[#652E3B]">
+          शुभ विवाह कार्यक्रम
+        </h2>
+      </div>
+
+      <div class="space-y-8 sm:space-y-10">
+        <!-- Event 01: Cream -->
+        <article class="grid md:grid-cols-2 rounded-2xl overflow-hidden border border-[#B89A62] bg-[#F7F2E8] shadow-lg">
+          <div class="overflow-hidden h-64 md:h-auto">
+            <img src="photo-2.webp" alt="Lagun Tika" class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" />
+          </div>
+          <div class="p-8 sm:p-10 flex flex-col justify-center">
+            <p class="font-cinzel text-xs tracking-[0.25em] text-[#B89A62] uppercase mb-2">Event 01</p>
+            <h3 class="font-cinzel text-2xl font-semibold text-[#652E3B] mb-1">LAGUN TIKA</h3>
+            <p class="font-hindi text-2xl text-[#28241F] mb-4">लगुन टीका</p>
+            <p class="font-cormorant italic text-lg text-[#28241F]/80 mb-5">
+              Sacred blessings and traditional Lagun Tika ceremony marking the auspicious start of the wedding day.
+            </p>
+            <div class="space-y-1.5 text-sm border-t border-[#B89A62]/40 pt-4">
+              <p class="font-medium text-[#652E3B] font-hindi"><span id="ev1-date">शनिवार, 23 जनवरी 2027 (Saturday)</span></p>
+              <p class="text-[#28241F]/80 font-semibold">12:00 PM &bull; <span class="font-hindi">दोपहर 12:00 बजे</span></p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Event 02: Emerald -->
+        <article class="grid md:grid-cols-2 rounded-2xl overflow-hidden border border-[#B89A62] bg-[#193D32] text-[#F7F2E8] shadow-lg">
+          <div class="p-8 sm:p-10 flex flex-col justify-center order-2 md:order-1">
+            <p class="font-cinzel text-xs tracking-[0.25em] text-[#B89A62] uppercase mb-2">Event 02</p>
+            <h3 class="font-cinzel text-2xl font-semibold text-[#E8D9BF] mb-1">SWAGAT BARAT</h3>
+            <p class="font-hindi text-2xl text-[#F7F2E8] mb-4">स्वागत बारात</p>
+            <p class="font-cormorant italic text-lg text-[#E8D9BF]/90 mb-5">
+              Grand musical procession, joyful celebrations, and warm welcome of the Barat.
+            </p>
+            <div class="space-y-1.5 text-sm border-t border-[#B89A62]/40 pt-4">
+              <p class="font-medium text-[#E8D9BF] font-hindi"><span id="ev2-date">शनिवार, 23 जनवरी 2027 (Saturday)</span></p>
+              <p class="text-[#F7F2E8]/90 font-semibold">7:00 PM &bull; <span class="font-hindi">सायं 7:00 बजे</span></p>
+            </div>
+          </div>
+          <div class="overflow-hidden h-64 md:h-auto order-1 md:order-2">
+            <img src="photo-3.webp" alt="Swagat Barat" class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" />
+          </div>
+        </article>
+
+        <!-- Event 03: Burgundy -->
+        <article class="grid md:grid-cols-2 rounded-2xl overflow-hidden border border-[#B89A62] bg-[#652E3B] text-[#F7F2E8] shadow-lg">
+          <div class="overflow-hidden h-64 md:h-auto">
+            <img src="photo-2.webp" alt="Preeti Bhoj" class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" />
+          </div>
+          <div class="p-8 sm:p-10 flex flex-col justify-center">
+            <p class="font-cinzel text-xs tracking-[0.25em] text-[#B89A62] uppercase mb-2">Event 03</p>
+            <h3 class="font-cinzel text-2xl font-semibold text-[#E8D9BF] mb-1">PREETI BHOJ</h3>
+            <p class="font-hindi text-2xl text-[#F7F2E8] mb-4">प्रीतिभोज</p>
+            <p class="font-cormorant italic text-lg text-[#E8D9BF]/90 mb-5">
+              An evening feast of traditional delicacies, love, and warm hospitality with family and friends.
+            </p>
+            <div class="space-y-1.5 text-sm border-t border-[#B89A62]/40 pt-4">
+              <p class="font-medium text-[#E8D9BF] font-hindi"><span id="ev3-date">शनिवार, 23 जनवरी 2027 (Saturday)</span></p>
+              <p class="text-[#F7F2E8]/90 font-semibold">8:00 PM &bull; <span class="font-hindi">रात्रि 8:00 बजे</span></p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Event 04: Cream -->
+        <article class="grid md:grid-cols-2 rounded-2xl overflow-hidden border border-[#B89A62] bg-[#F7F2E8] shadow-lg">
+          <div class="p-8 sm:p-10 flex flex-col justify-center order-2 md:order-1">
+            <p class="font-cinzel text-xs tracking-[0.25em] text-[#B89A62] uppercase mb-2">Event 04</p>
+            <h3 class="font-cinzel text-2xl font-semibold text-[#652E3B] mb-1">VIDAI</h3>
+            <p class="font-hindi text-2xl text-[#28241F] mb-4">विदाई तारों की छांव में</p>
+            <p class="font-cormorant italic text-lg text-[#28241F]/80 mb-5">
+              Heartfelt farewell beneath the stars as the couple begins their new life together.
+            </p>
+            <div class="space-y-1.5 text-sm border-t border-[#B89A62]/40 pt-4">
+              <p class="font-medium text-[#652E3B] font-hindi"><span id="ev4-date">रविवार, 24 जनवरी 2027 (Sunday)</span></p>
+              <p class="text-[#28241F]/80 font-hindi">प्रातः बेला (तारों की छांव में)</p>
+            </div>
+          </div>
+          <div class="overflow-hidden h-64 md:h-auto order-1 md:order-2">
+            <img src="photo-3.webp" alt="Vidai" class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" />
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- F. Section 4: Wedding Destination / Venue (#venue) -->
+  <section id="venue" class="py-16 sm:py-24 px-4 bg-[#652E3B] border-t-2 border-[#B89A62]">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="font-cinzel text-xs tracking-[0.28em] text-[#B89A62] uppercase mb-2">
+          The Wedding Destination
+        </p>
+        <h2 class="font-hindi text-3xl sm:text-5xl font-bold text-[#F7F2E8]">
+          विवाह स्थल
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 rounded-2xl overflow-hidden border-2 border-[#B89A62] bg-[#F7F2E8] shadow-2xl">
+        <div class="flex flex-col">
+          <img src="photo-3.webp" alt="Hanuman Vatika" class="w-full h-56 object-cover" />
+          <div class="p-8 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 id="venue-name-hi" class="font-hindi text-2xl font-bold text-[#652E3B] mb-1">हनुमान वाटिका</h3>
+              <p id="venue-name-en" class="font-cinzel text-sm tracking-[0.2em] text-[#B89A62] uppercase mb-4">HANUMAN VATIKA</p>
+              <p id="venue-address" class="font-hindi text-base text-[#28241F] leading-relaxed mb-2">
+                हनुमान नगर, बाह, आगरा
+              </p>
+              <p class="text-sm text-[#28241F]/75 mb-6">
+                Hanuman Vatika, Hanuman Nagar, Bah, Agra, Uttar Pradesh, India
+              </p>
+            </div>
+
+            <div class="flex flex-wrap gap-3">
+              <a id="venue-maps-link" href="https://maps.google.com/?q=Hanuman+Vatika+Hanuman+Nagar+Bah+Agra+Uttar+Pradesh" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#193D32] hover:bg-[#652E3B] text-[#F7F2E8] font-cinzel text-xs tracking-wider uppercase transition-colors">
+                <i data-lucide="map-pin" class="w-4 h-4 text-[#B89A62]"></i>
+                Get Directions
+              </a>
+              <button id="copy-address-btn" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-[#652E3B] text-[#652E3B] hover:bg-[#652E3B] hover:text-[#F7F2E8] font-hindi text-sm transition-colors">
+                <i data-lucide="copy" class="w-4 h-4"></i>
+                पता कॉपी करें
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-[#E8D9BF]/60 p-8 flex flex-col items-center justify-center text-center border-t md:border-t-0 md:border-l border-[#B89A62]/50">
+          <div class="w-16 h-16 rounded-full bg-[#193D32] text-[#E8D9BF] border-2 border-[#B89A62] flex items-center justify-center mb-4 shadow-md">
+            <i data-lucide="compass" class="w-8 h-8"></i>
+          </div>
+          <p class="font-cinzel text-xs tracking-[0.25em] text-[#652E3B] uppercase mb-2">Interactive Navigation</p>
+          <p id="venue-card-label" class="font-hindi text-xl font-semibold text-[#28241F] mb-2">हनुमान वाटिका</p>
+          <p class="font-hindi text-sm text-[#28241F]/80 max-w-xs mb-6">
+            हनुमान नगर, बाह, आगरा — सीधे Google Maps में रास्ता देखने के लिए नीचे क्लिक करें।
+          </p>
+          <a id="venue-maps-btn-2" href="https://maps.google.com/?q=Hanuman+Vatika+Hanuman+Nagar+Bah+Agra+Uttar+Pradesh" target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-full bg-[#652E3B] hover:bg-[#193D32] text-[#F7F2E8] font-cinzel text-xs tracking-[0.18em] uppercase border border-[#B89A62] shadow transition-colors">
+            Open Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- G. Section 5: Countdown (#countdown) -->
+  <section id="countdown" class="py-16 sm:py-24 px-4 bg-[#193D32] text-[#F7F2E8] border-y-2 border-[#B89A62]">
+    <div class="max-w-4xl mx-auto text-center">
+      <p class="font-cinzel text-xs tracking-[0.3em] text-[#B89A62] uppercase mb-3">
+        The Countdown To Forever
+      </p>
+      <h2 id="countdown-couple" class="font-hindi text-3xl sm:text-5xl font-bold text-[#F7F2E8] mb-2">
+        अंश ❤️ आशुतोष
+      </h2>
+      <p id="countdown-date-en" class="font-cinzel text-sm tracking-[0.25em] text-[#E8D9BF] mb-8">
+        23 JANUARY 2027
+      </p>
+
+      <div id="countdown-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-2xl mx-auto mb-6">
+        <div class="bg-[#F7F2E8]/10 border border-[#B89A62]/60 rounded-xl p-4">
+          <p id="cd-days" class="font-cinzel text-3xl sm:text-4xl font-bold text-[#E8D9BF]">00</p>
+          <p class="text-xs tracking-widest uppercase text-[#B89A62] mt-1">Days</p>
+        </div>
+        <div class="bg-[#F7F2E8]/10 border border-[#B89A62]/60 rounded-xl p-4">
+          <p id="cd-hours" class="font-cinzel text-3xl sm:text-4xl font-bold text-[#E8D9BF]">00</p>
+          <p class="text-xs tracking-widest uppercase text-[#B89A62] mt-1">Hours</p>
+        </div>
+        <div class="bg-[#F7F2E8]/10 border border-[#B89A62]/60 rounded-xl p-4">
+          <p id="cd-mins" class="font-cinzel text-3xl sm:text-4xl font-bold text-[#E8D9BF]">00</p>
+          <p class="text-xs tracking-widest uppercase text-[#B89A62] mt-1">Minutes</p>
+        </div>
+        <div class="bg-[#F7F2E8]/10 border border-[#B89A62]/60 rounded-xl p-4">
+          <p id="cd-secs" class="font-cinzel text-3xl sm:text-4xl font-bold text-[#E8D9BF]">00</p>
+          <p class="text-xs tracking-widest uppercase text-[#B89A62] mt-1">Seconds</p>
+        </div>
+      </div>
+
+      <p id="countdown-celebration" class="hidden font-cinzel text-xl sm:text-2xl tracking-[0.2em] text-[#E8D9BF] uppercase">
+        The Celebration Has Begun &bull; <span class="font-hindi">शुभ विवाह</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- H. Section 6: Family Members (#family) -->
+  <section id="family" class="py-16 sm:py-24 px-4">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="font-cinzel text-xs tracking-[0.28em] text-[#B89A62] uppercase mb-2">
+          With Love From Our Families
+        </p>
+        <h2 class="font-hindi text-3xl sm:text-5xl font-bold text-[#652E3B]">
+          परिवार एवं स्नेहीजन
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 font-hindi">
+        <div class="bg-[#F7F2E8] border border-[#B89A62] rounded-2xl p-6 shadow-md">
+          <h3 class="text-xl font-bold text-[#652E3B] border-b border-[#B89A62]/40 pb-2 mb-3">प्रेषक</h3>
+          <ul class="space-y-1.5 text-[#28241F]">
+            <li>गंगा प्रसाद शर्मा</li>
+            <li>मुकेश कुमार शर्मा</li>
+          </ul>
+          <p class="text-xs text-[#652E3B] mt-4 pt-3 border-t border-[#B89A62]/30 leading-relaxed">
+            A-3/441, 442, नन्द नगरी, दिल्ली – 110093
+          </p>
+        </div>
+
+        <div class="bg-[#F7F2E8] border border-[#B89A62] rounded-2xl p-6 shadow-md">
+          <h3 class="text-xl font-bold text-[#652E3B] border-b border-[#B89A62]/40 pb-2 mb-3">दर्शनाभिलाषी</h3>
+          <ul class="space-y-1.5 text-[#28241F]">
+            <li>छत्रपाल, चन्द्रकान्त</li>
+            <li>शशिकान्त, रविकान्त</li>
+            <li>प्रशांत, देवेश, अनुभव</li>
+            <li>अभिनव</li>
+          </ul>
+        </div>
+
+        <div class="bg-[#F7F2E8] border border-[#B89A62] rounded-2xl p-6 shadow-md">
+          <h3 class="text-xl font-bold text-[#652E3B] border-b border-[#B89A62]/40 pb-2 mb-3">स्वागत</h3>
+          <ul class="space-y-1.5 text-[#28241F]">
+            <li>आकाश, आशीष</li>
+            <li>अरुण, अंश, वंश</li>
+            <li>कान्हा, अरनव</li>
+          </ul>
+        </div>
+
+        <div class="bg-[#F7F2E8] border border-[#B89A62] rounded-2xl p-6 shadow-md">
+          <h3 class="text-xl font-bold text-[#652E3B] border-b border-[#B89A62]/40 pb-2 mb-3">विनीत</h3>
+          <ul class="space-y-1.5 text-[#28241F]">
+            <li>बालकिशन</li>
+            <li>प्रमोद, केशव</li>
+            <li>दिनेश</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- I. Section 7: Contact & RSVP (#contact) -->
+  <section id="contact" class="py-12 sm:py-20 px-4">
+    <div class="max-w-3xl mx-auto bg-[#F7F2E8] border-2 border-[#B89A62] rounded-2xl p-8 sm:p-12 text-center shadow-lg">
+      <p class="font-cinzel text-xs tracking-[0.28em] text-[#B89A62] uppercase mb-2">
+        Contact &amp; RSVP
+      </p>
+      <h2 class="font-hindi text-3xl sm:text-4xl font-bold text-[#652E3B] mb-8">
+        स्वागत एवं संपर्क सूत्र
+      </h2>
+
+      <div id="contacts-grid" class="grid sm:grid-cols-2 gap-4 mb-8">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- In-page RSVP Form -->
+      <div class="bg-white/75 border border-[#B89A62]/60 rounded-xl p-6 mb-7 text-left">
+        <h3 class="font-hindi text-xl font-bold text-[#652E3B] mb-1">शादी में आने की पुष्टि (RSVP)</h3>
+        <p class="text-xs text-[#28241F]/70 mb-4">कृपया अपनी उपस्थिति की जानकारी साझा करें:</p>
+        <form id="rsvp-form" class="grid sm:grid-cols-3 gap-3">
+          <input id="rsvp-name" type="text" required placeholder="आपका नाम (Your Name)" class="px-3.5 py-2.5 rounded-lg border border-[#B89A62] bg-white text-sm focus:outline-none focus:ring-2 focus:ring-[#652E3B]" />
+          <select id="rsvp-guests" class="px-3.5 py-2.5 rounded-lg border border-[#B89A62] bg-white text-sm focus:outline-none focus:ring-2 focus:ring-[#652E3B]">
+            <option value="1">1 Guest</option>
+            <option value="2" selected>2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4+">4+ Guests</option>
+          </select>
+          <button type="submit" class="px-5 py-2.5 rounded-lg bg-[#652E3B] hover:bg-[#193D32] text-[#F7F2E8] font-cinzel text-xs tracking-wider uppercase transition-colors">
+            Confirm RSVP
+          </button>
+        </form>
+        <p id="rsvp-status" class="hidden mt-3 text-sm font-hindi text-[#193D32] font-semibold"></p>
+      </div>
+
+      <a id="whatsapp-cta" href="https://wa.me/919810713490" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-[#193D32] hover:bg-[#652E3B] text-[#F7F2E8] font-hindi text-base border border-[#B89A62] shadow-md transition-all hover:scale-105">
+        <i data-lucide="message-circle" class="w-5 h-5 text-[#B89A62]"></i>
+        WhatsApp पर संपर्क करें
+      </a>
+    </div>
+  </section>
+
+  <!-- J. Footer -->
+  <footer class="py-14 px-4 bg-[#193D32] text-[#F7F2E8] border-t-2 border-[#B89A62] text-center">
+    <div class="max-w-2xl mx-auto">
+      <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-[#652E3B] border border-[#B89A62] flex items-center justify-center">
+        <i data-lucide="crown" class="w-6 h-6 text-[#E8D9BF]"></i>
+      </div>
+      <p class="font-hindi text-base text-[#E8D9BF] mb-2">॥ श्री गणेशाय नमः ॥</p>
+      <h3 id="footer-couple" class="font-hindi text-2xl sm:text-3xl font-bold mb-2">
+        आयु० अंश (देवांशी) ♥ चि० आशुतोष पाराशर
+      </h3>
+      <p id="footer-date" class="font-hindi text-base text-[#B89A62] mb-5">23 – 24 जनवरी 2027 &bull; हनुमान वाटिका, बाह, आगरा</p>
+      <p class="font-hindi text-base text-[#E8D9BF]/90 mb-4">
+        “आपका स्नेह एवं आशीर्वाद हमारे लिए अमूल्य है।”
+      </p>
+      <p id="footer-family" class="font-hindi text-sm tracking-wide text-[#B89A62]">
+        प्रेषक: गंगा प्रसाद शर्मा एवं मुकेश कुमार शर्मा परिवार
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating Bottom-Left Audio Controller -->
+  <div class="fixed bottom-4 left-4 z-40 flex items-center gap-2 bg-[#193D32]/95 border border-[#B89A62] rounded-full p-1.5 shadow-xl backdrop-blur-sm">
+    <button id="music-toggle-btn" type="button" aria-label="Play or Pause Music" class="flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#652E3B] text-[#F7F2E8] text-xs font-medium hover:bg-[#B89A62] hover:text-[#28241F] transition-colors">
+      <i id="music-icon" data-lucide="volume-x" class="w-4 h-4"></i>
+      <span id="music-label">Play Music</span>
+    </button>
+  </div>
+
+  <!-- Floating Bottom-Right Scroll Control -->
+  <div class="fixed bottom-4 right-4 z-40 flex items-center gap-2">
+    <button id="scroll-next-btn" type="button" aria-label="Scroll Down to Next Section" class="flex items-center gap-2 px-4 py-2.5 rounded-full bg-[#193D32]/95 hover:bg-[#652E3B] text-[#F7F2E8] border border-[#B89A62] text-xs font-cinzel tracking-wider uppercase shadow-xl transition-all hover:scale-105">
+      <span>Scroll Down</span>
+      <i data-lucide="arrow-down" class="w-3.5 h-3.5 text-[#B89A62]"></i>
+    </button>
+  </div>
+
+  <!-- Customize Invitation Modal -->
+  <div id="customizer-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm">
+    <div class="bg-[#F7F2E8] border-2 border-[#B89A62] rounded-2xl w-full max-w-lg max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-[#B89A62]/40 pb-4 mb-5">
+        <div>
+          <h3 class="font-cinzel text-lg font-bold text-[#652E3B]">Customize Invitation</h3>
+          <p class="text-xs text-[#28241F]/70">Edit any spelling or detail and download your ready-to-host HTML.</p>
+        </div>
+        <button id="close-customizer-btn" type="button" class="p-2 rounded-full hover:bg-[#652E3B]/10 text-[#652E3B]">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form id="customizer-form" class="space-y-4 text-sm">
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block font-medium text-[#652E3B] mb-1">Bride Name (English)</label>
+            <input id="inp-bride-en" type="text" value="ANSH" class="w-full px-3 py-2 rounded-lg border border-[#B89A62] bg-white focus:outline-none focus:ring-2 focus:ring-[#652E3B]" />
+          </div>
+          <div>
+            <label class="block font-medium text-[#652E3B] mb-1">Groom Name (English)</label>
+            <input id="inp-groom-en" type="text" value="ASHUTOSH" class="w-full px-3 py-2 rounded-lg border border-[#B89A62] bg-white focus:outline-none focus:ring-2 focus:ring-[#652E3B]" />
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block font-medium text-[#652E3B] mb-1">Bride Name (Hindi)</label>
+            <input id="inp-bride-hi" type="text" value="आयु० अंश (देवांशी)" class="w-full px-3 py-2 rounded-lg border border-[#B89A62] bg-white font-hindi focus:outline-none focus:ring-2 focus:ring-[#652E3B]" />
+          </div>
+          <div>
+            <label class="block font-medium text-[#652E3B] mb-1">Groom Name (Hindi)</label>
+            <input id="inp-groom-hi" type="text" value="चि० आशुतोष पाराशर" class="w-full px-3 py-2 rounded-lg border border-[#B89A62] bg-white font-hindi focus:outline-none focus:ring-2 focus:ring-[#652E3B]" />
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block font-medium text-[#652E3B] mb-1">Monogram Seal</label>
+            <input id="inp-monogram" type="text" value="A & A" class="w-full px-3 py-2 rounded-lg border border-[#B89A62] bg-white focus:outline-none focus:ring-2 focus:ring-[#652E3B]" />
+          </div>
+          <div>
+            <label class="block font-medium text-[#652E3B] mb-1">Wedding Date</label>
+            <input id="inp-date" type="date" value="2027-01-23" class="w-full px-3 py-2 rounded-lg border border-[#B89A62] bg-white focus:outline-none focus:ring-2 focus:ring-[#652E3B]" />
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block font-medium text-[#652E3B] mb-1">Venue Name</label>
+            <input id="inp-venue-name" type="text" value="हनुमान वाटिका" class="w-full px-3 py-2 rounded-lg border border-[#B89A62] bg-white font-hindi focus:outline-none focus:ring-2 focus:ring-[#652E3B]" />
+          </div>
+          <div>
+            <label class="block font-medium text-[#652E3B] mb-1">City (Short)</label>
+            <input id="inp-city" type="text" value="बाह, आगरा" class="w-full px-3 py-2 rounded-lg border border-[#B89A62] bg-white font-hindi focus:outline-none focus:ring-2 focus:ring-[#652E3B]" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block font-medium text-[#652E3B] mb-1">Full Venue Address</label>
+          <input id="inp-address" type="text" value="हनुमान नगर, बाह, आगरा" class="w-full px-3 py-2 rounded-lg border border-[#B89A62] bg-white font-hindi focus:outline-none focus:ring-2 focus:ring-[#652E3B]" />
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block font-medium text-[#652E3B] mb-1">Family Sign-Off</label>
+            <input id="inp-family" type="text" value="प्रेषक: गंगा प्रसाद शर्मा एवं मुकेश कुमार शर्मा परिवार" class="w-full px-3 py-2 rounded-lg border border-[#B89A62] bg-white font-hindi focus:outline-none focus:ring-2 focus:ring-[#652E3B]" />
+          </div>
+          <div>
+            <label class="block font-medium text-[#652E3B] mb-1">Primary WhatsApp / Phone</label>
+            <input id="inp-phone" type="text" value="9810713490" class="w-full px-3 py-2 rounded-lg border border-[#B89A62] bg-white focus:outline-none focus:ring-2 focus:ring-[#652E3B]" />
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-3 pt-3 border-t border-[#B89A62]/40">
+          <button type="submit" class="flex-1 px-5 py-2.5 rounded-full bg-[#193D32] hover:bg-[#652E3B] text-[#F7F2E8] font-cinzel text-xs tracking-wider uppercase transition-colors">
+            Apply Changes
+          </button>
+          <button id="download-html-btn" type="button" class="px-5 py-2.5 rounded-full bg-[#B89A62] hover:bg-[#652E3B] text-[#28241F] hover:text-[#F7F2E8] font-cinzel text-xs tracking-wider uppercase transition-colors flex items-center gap-1.5">
+            <i data-lucide="download" class="w-4 h-4"></i>
+            Download HTML
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const state = {
+      brideEn: "ANSH",
+      groomEn: "ASHUTOSH",
+      brideHi: "आयु० अंश (देवांशी)",
+      groomHi: "चि० आशुतोष पाराशर",
+      monogram: "A & A",
+      dateIso: "2027-01-23",
+      venueName: "हनुमान वाटिका",
+      city: "बाह, आगरा",
+      address: "हनुमान नगर, बाह, आगरा",
+      family: "प्रेषक: गंगा प्रसाद शर्मा एवं मुकेश कुमार शर्मा परिवार",
+      contacts: ["9810713490", "8178375429"]
+    };
+
+    const hindiMonths = [
+      "जनवरी", "फरवरी", "मार्च", "अप्रैल", "मई", "जून",
+      "जुलाई", "अगस्त", "सितंबर", "अक्टूबर", "नवंबर", "दिसंबर"
+    ];
+
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      document.getElementById("toast-message").textContent = msg;
+      toast.classList.remove("opacity-0", "pointer-events-none");
+      setTimeout(() => {
+        toast.classList.add("opacity-0", "pointer-events-none");
+      }, 2400);
+    }
+
+    function formatDates(dateStr) {
+      const d = new Date(dateStr + "T12:00:00");
+      if (isNaN(d.getTime())) return null;
+      const day = d.getDate();
+      const monthIdx = d.getMonth();
+      const year = d.getFullYear();
+      const nextDay = new Date(d.getTime() + 86400000);
+      const nextDayNum = nextDay.getDate();
+      const monthEn = d.toLocaleString("en-US", { month: "long" }).toUpperCase();
+      return {
+        targetMs: d.getTime(),
+        hiRange: `${day} – ${nextDayNum} ${hindiMonths[monthIdx]} ${year}`,
+        enRange: `${day} – ${nextDayNum} ${monthEn} ${year}`,
+        enShort: `${day} ${monthEn} ${year}`
+      };
+    }
+
+    function renderContacts() {
+      const grid = document.getElementById("contacts-grid");
+      grid.innerHTML = state.contacts.map((num) => `
+        <a href="tel:+91${num}" class="flex items-center justify-between p-4 rounded-xl border border-[#B89A62]/70 bg-white/70 hover:bg-[#193D32] hover:text-[#F7F2E8] group transition-colors">
+          <div class="text-left">
+            <p class="font-cinzel text-[10px] tracking-[0.2em] text-[#B89A62] uppercase">Tap To Call &bull; कॉल करें</p>
+            <p class="font-cinzel text-lg font-semibold text-[#652E3B] group-hover:text-[#F7F2E8]">+91 ${num}</p>
+          </div>
+          <span class="w-10 h-10 rounded-full bg-[#652E3B]/10 group-hover:bg-[#B89A62] text-[#652E3B] group-hover:text-[#28241F] flex items-center justify-center transition-colors">
+            <i data-lucide="phone" class="w-4 h-4"></i>
+          </span>
+        </a>
+      `).join("");
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function applyStateToDOM() {
+      const pairEn = `${state.brideEn} & ${state.groomEn}`;
+      document.title = `Wedding Invitation | ${state.brideHi} ❤️ ${state.groomHi}`;
+      document.getElementById("gate-couple-en").textContent = pairEn;
+      document.getElementById("nav-brand").textContent = pairEn;
+      document.getElementById("gate-monogram").textContent = state.monogram;
+      document.getElementById("hero-bride-hi").textContent = state.brideHi;
+      document.getElementById("hero-groom-hi").textContent = state.groomHi;
+      document.getElementById("inv-bride-hi").textContent = state.brideHi;
+      document.getElementById("inv-groom-hi").textContent = state.groomHi;
+      document.getElementById("footer-couple").textContent = `${state.brideHi} ♥ ${state.groomHi}`;
+      document.getElementById("footer-family").textContent = state.family;
+
+      const dates = formatDates(state.dateIso);
+      if (dates) {
+        document.getElementById("gate-month-year").textContent = dates.enRange;
+        document.getElementById("hero-date-hi").textContent = dates.hiRange;
+        document.getElementById("footer-date").textContent = `${dates.hiRange} • ${state.venueName}, ${state.city}`;
+        document.getElementById("countdown-date-en").textContent = dates.enShort;
+      }
+
+      document.getElementById("hero-venue-short").textContent = `${state.venueName}, ${state.city}`;
+      document.getElementById("venue-name-hi").textContent = state.venueName;
+      document.getElementById("venue-card-label").textContent = state.venueName;
+      document.getElementById("venue-address").textContent = state.address;
+
+      const mapQuery = encodeURIComponent(`${state.venueName} ${state.address}`);
+      const mapUrl = `https://maps.google.com/?q=${mapQuery}`;
+      document.getElementById("venue-maps-link").href = mapUrl;
+      document.getElementById("venue-maps-btn-2").href = mapUrl;
+
+      const waMsg = encodeURIComponent(`नमस्ते! ${state.brideHi} एवं ${state.groomHi} के शुभ विवाह समारोह के बारे में जानकारी चाहिए।`);
+      document.getElementById("whatsapp-cta").href = `https://wa.me/91${state.contacts[0]}?text=${waMsg}`;
+
+      renderContacts();
+    }
+
+    function updateCountdown() {
+      const dates = formatDates(state.dateIso);
+      if (!dates) return;
+      const diff = dates.targetMs - Date.now();
+      const grid = document.getElementById("countdown-grid");
+      const celeb = document.getElementById("countdown-celebration");
+      if (diff <= 0) {
+        grid.classList.add("hidden");
+        celeb.classList.remove("hidden");
+        return;
+      }
+      grid.classList.remove("hidden");
+      celeb.classList.add("hidden");
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+      document.getElementById("cd-days").textContent = String(days).padStart(2, "0");
+      document.getElementById("cd-hours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("cd-mins").textContent = String(mins).padStart(2, "0");
+      document.getElementById("cd-secs").textContent = String(secs).padStart(2, "0");
+    }
+
+    let audioCtx = null;
+    let musicTimer = null;
+    let isPlaying = false;
+    const notes = [261.63, 293.66, 329.63, 392.00, 440.00, 523.25, 440.00, 392.00];
+    let noteIdx = 0;
+
+    function playNextNote() {
+      if (!audioCtx || !isPlaying) return;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = "sine";
+      osc.frequency.value = notes[noteIdx % notes.length];
+      gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.06, audioCtx.currentTime + 0.12);
+      gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 1.4);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start();
+      osc.stop(audioCtx.currentTime + 1.45);
+      noteIdx++;
+    }
+
+    function setMusicState(play) {
+      isPlaying = play;
+      const icon = document.getElementById("music-icon");
+      const label = document.getElementById("music-label");
+      if (play) {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+        playNextNote();
+        clearInterval(musicTimer);
+        musicTimer = setInterval(playNextNote, 1300);
+        icon.setAttribute("data-lucide", "volume-2");
+        label.textContent = "Pause Music";
+      } else {
+        clearInterval(musicTimer);
+        icon.setAttribute("data-lucide", "volume-x");
+        label.textContent = "Play Music";
+      }
+      if (window.lucide) lucide.createIcons();
+    }
+
+    document.getElementById("open-invite-btn").addEventListener("click", () => {
+      document.getElementById("intro-overlay").classList.add("fade-out-gate");
+      setMusicState(true);
+    });
+
+    document.getElementById("skip-intro-btn").addEventListener("click", () => {
+      document.getElementById("intro-overlay").classList.add("fade-out-gate");
+    });
+
+    document.getElementById("music-toggle-btn").addEventListener("click", () => {
+      setMusicState(!isPlaying);
+    });
+
+    window.addEventListener("scroll", () => {
+      const header = document.getElementById("main-header");
+      if (window.scrollY > 60) {
+        header.classList.add("bg-[#F7F2E8]/95", "backdrop-blur-md", "text-[#652E3B]", "border-[#B89A62]/60", "shadow-sm");
+        header.classList.remove("text-[#F7F2E8]", "border-transparent");
+      } else {
+        header.classList.remove("bg-[#F7F2E8]/95", "backdrop-blur-md", "text-[#652E3B]", "border-[#B89A62]/60", "shadow-sm");
+        header.classList.add("text-[#F7F2E8]", "border-transparent");
+      }
+    });
+
+    document.getElementById("mobile-menu-btn").addEventListener("click", () => {
+      document.getElementById("mobile-menu").classList.toggle("hidden");
+    });
+    document.querySelectorAll("#mobile-menu a").forEach((a) => {
+      a.addEventListener("click", () => document.getElementById("mobile-menu").classList.add("hidden"));
+    });
+
+    document.getElementById("copy-address-btn").addEventListener("click", () => {
+      const text = `${state.venueName}, ${state.address}`;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast("Venue address copied!"));
+      } else {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast("Venue address copied!");
+      }
+    });
+
+    // RSVP Form Handler
+    document.getElementById("rsvp-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const guestName = document.getElementById("rsvp-name").value.trim();
+      const guestsCount = document.getElementById("rsvp-guests").value;
+      if (!guestName) return;
+      const statusEl = document.getElementById("rsvp-status");
+      statusEl.textContent = `धन्यवाद ${guestName} जी! (${guestsCount} मेहमान) — आपकी उपस्थिति दर्ज कर ली गई है।`;
+      statusEl.classList.remove("hidden");
+      const waRsvp = encodeURIComponent(`नमस्ते! मैं ${guestName} (${guestsCount} मेहमान) अंश और आशुतोष के शुभ विवाह समारोह में शामिल होने की पुष्टि करता/करती हूँ।`);
+      document.getElementById("whatsapp-cta").href = `https://wa.me/91${state.contacts[0]}?text=${waRsvp}`;
+      showToast("RSVP confirmed!");
+    });
+
+    const sectionIds = ["top", "vandana", "events", "venue", "countdown", "family", "contact"];
+    document.getElementById("scroll-next-btn").addEventListener("click", () => {
+      const y = window.scrollY + 120;
+      for (const id of sectionIds) {
+        const el = document.getElementById(id);
+        if (el && el.offsetTop > y) {
+          el.scrollIntoView({ behavior: "smooth" });
+          return;
+        }
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    const modal = document.getElementById("customizer-modal");
+    function openModal() {
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+    function closeModal() {
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+    document.getElementById("open-customizer-nav").addEventListener("click", openModal);
+    document.getElementById("open-customizer-mobile").addEventListener("click", openModal);
+    document.getElementById("close-customizer-btn").addEventListener("click", closeModal);
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    document.getElementById("customizer-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      state.brideEn = document.getElementById("inp-bride-en").value.trim().toUpperCase() || "ANSH";
+      state.groomEn = document.getElementById("inp-groom-en").value.trim().toUpperCase() || "ASHUTOSH";
+      state.brideHi = document.getElementById("inp-bride-hi").value.trim() || state.brideEn;
+      state.groomHi = document.getElementById("inp-groom-hi").value.trim() || state.groomEn;
+      state.monogram = document.getElementById("inp-monogram").value.trim() || `${state.brideEn[0]} & ${state.groomEn[0]}`;
+      state.dateIso = document.getElementById("inp-date").value || "2027-01-23";
+      state.venueName = document.getElementById("inp-venue-name").value.trim() || "हनुमान वाटिका";
+      state.city = document.getElementById("inp-city").value.trim() || "बाह, आगरा";
+      state.address = document.getElementById("inp-address").value.trim() || state.address;
+      state.family = document.getElementById("inp-family").value.trim() || state.family;
+      const phoneVal = document.getElementById("inp-phone").value.replace(/\D/g, "").slice(-10);
+      if (phoneVal.length === 10) state.contacts[0] = phoneVal;
+
+      applyStateToDOM();
+      updateCountdown();
+      closeModal();
+      showToast("Invitation updated!");
+    });
+
+    document.getElementById("download-html-btn").addEventListener("click", () => {
+      const htmlContent = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+      const blob = new Blob([htmlContent], { type: "text/html" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `${state.brideEn.toLowerCase()}-and-${state.groomEn.toLowerCase()}-wedding.html`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("HTML downloaded! Ready for Vercel.");
+    });
+
+    applyStateToDOM();
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+    if (window.lucide) lucide.createIcons();
+  </script>
+</body>
+</html>
