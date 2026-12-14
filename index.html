@@ -790,42 +790,20 @@
       document.getElementById("cd-secs").textContent = String(secs).padStart(2, "0");
     }
 
-    let audioCtx = null;
-    let musicTimer = null;
     let isPlaying = false;
-    const notes = [261.63, 293.66, 329.63, 392.00, 440.00, 523.25, 440.00, 392.00];
-    let noteIdx = 0;
-
-    function playNextNote() {
-      if (!audioCtx || !isPlaying) return;
-      const osc = audioCtx.createOscillator();
-      const gain = audioCtx.createGain();
-      osc.type = "sine";
-      osc.frequency.value = notes[noteIdx % notes.length];
-      gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
-      gain.gain.exponentialRampToValueAtTime(0.06, audioCtx.currentTime + 0.12);
-      gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 1.4);
-      osc.connect(gain);
-      gain.connect(audioCtx.destination);
-      osc.start();
-      osc.stop(audioCtx.currentTime + 1.45);
-      noteIdx++;
-    }
+    const bgAudio = new Audio("VID_20261214_190955_033.mp3");
+    bgAudio.loop = true;
 
     function setMusicState(play) {
       isPlaying = play;
       const icon = document.getElementById("music-icon");
       const label = document.getElementById("music-label");
       if (play) {
-        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-        if (audioCtx.state === "suspended") audioCtx.resume();
-        playNextNote();
-        clearInterval(musicTimer);
-        musicTimer = setInterval(playNextNote, 1300);
+        bgAudio.play().catch(() => {});
         icon.setAttribute("data-lucide", "volume-2");
         label.textContent = "Pause Music";
       } else {
-        clearInterval(musicTimer);
+        bgAudio.pause();
         icon.setAttribute("data-lucide", "volume-x");
         label.textContent = "Play Music";
       }
